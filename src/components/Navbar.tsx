@@ -39,18 +39,19 @@ const Navbar = () => {
       ScrollSmoother.refresh(true);
     });
   }, []);
+
   return (
     <>
       <div className="header">
         <a href="/#" className="navbar-title" data-cursor="disable">
-          Logo
+          VB
         </a>
         <a
-          href="mailto:example@mail.com"
+          href="mailto:vaibhavbhawsar898@gmail.com"
           className="navbar-connect"
           data-cursor="disable"
         >
-          example@mail.com
+          vaibhavbhawsar898@gmail.com
         </a>
         <ul>
           <li>

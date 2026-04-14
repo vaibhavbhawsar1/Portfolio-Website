@@ -6,13 +6,19 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          I'm a Computer Science Engineering student at Prestige Institute of
+          Engineering Management and Research, Indore (B.Tech, 2023–2027).
+          I'm passionate about Artificial Intelligence, Machine Learning, and
+          Data Analysis, with hands-on experience in Python, C, and C++.
+          I enjoy building intelligent systems that solve real-world problems,
+          and I love working in collaborative team environments. Beyond
+          academics, I've represented my college in multiple sports including
+          Kabaddi, Table Tennis, Basketball, Volleyball, and Kho-Kho, winning
+          1st place at a State-Level Kabaddi Tournament.
         </p>
       </div>
     </div>
   );
 };
 
-export default About;
+export default About
